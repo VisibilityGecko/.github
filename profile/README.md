@@ -12,26 +12,31 @@ Your buyers ask ChatGPT, Claude, Gemini and Perplexity what to buy, and Google a
 
 ## How it works
 
-1. **We ask what your buyers ask.** Fifty real buying questions in your category, put to every major AI assistant. You see who gets named, who doesn't, and which facts about you are wrong.
-2. **We write what AI quotes.** Articles, comparison pages and free tools for your site, plus Reddit threads, comparison lists and links in the places AI reads.
+1. **We ask what your buyers ask.** An AEO audit first: fifty real buying questions in your category, put to every major AI assistant, and the technical fixes that let AI read your site. You see who gets named, who doesn't, and what to focus on.
+2. **We write what AI quotes.** Five pieces for your blog a month, like vs and alternatives pages, plus ten Reddit brand mentions and a listing on a third-party site AI assistants quote.
 3. **We watch what changes.** Once a month you get a short report: where you're named now, what moved, and what your rivals did.
 
-## What you get every month
+## What you get
 
-- 5 articles, written to rank and get cited by AI
-- 5 comparison and alternatives pages
-- 2 free tools for your site
-- Broken things found, with the exact fix
-- 5 contributions around the web: Reddit threads, comparison lists and links, all posted openly as your brand
-- The 50 questions re-tested across ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews, in a monthly report
+To start:
 
-We publish with your editor access once you approve, or hand everything over as a GitHub repo or Google Docs for your team.
+- An initial AEO audit: what to optimize and focus on
+- Technical SEO and AEO fixes, so your website is visible to LLMs
+
+Every month:
+
+- 50 tracked prompts your potential customers use, re-tested across ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews, in a monthly report
+- 10 Reddit brand mentions, posted openly as your brand
+- 1 listing on a third-party site that AI assistants quote
+- 5 pieces for your blog: vs pages, alternatives pages and the like
+
+We publish and make the fixes with your editor access once you approve, or hand the work over as a GitHub repo or Google Docs, with the fixes as exact instructions for your team.
 
 **$999 a month**, month to month, cancel any month. Not happy after month one? Full refund. First delivery late? Month one is free. [How refunds work](https://visibilitygecko.com/terms#refunds)
 
 ## How we work
 
-- Alek checks every article, post and report before it reaches you, and answers your replies himself.
+- Alek checks every audit, blog piece, post and report before it reaches you, and answers your replies himself.
 - Everything is posted openly as your brand. No fake accounts, no bought votes, no fake reviews.
 - We never promise mentions or rankings. We report what moved.
 
